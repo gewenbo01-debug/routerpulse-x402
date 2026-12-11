@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/routerpulse-x402",
+  "title": "RouterPulse x402 — LLM Price-Hike Auto-Router & Failover Guard",
+  "description": "Simulate LLM price shocks, audit router configs & compile OpenAI/LiteLLM failover policies via MCP/x402.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/routerpulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://router.psyverse.fun/mcp"
+    }
+  ]
+}

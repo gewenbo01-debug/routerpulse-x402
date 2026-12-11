@@ -1,0 +1,29 @@
+{
+  "name": "routerpulse-x402",
+  "version": "1.0.0",
+  "description": "LLM Price-Hike Auto-Router & OpenAI-Compatible Failover Guard (DeepSeek 10x Shock Calculator, LiteLLM/OpenRouter Config Compiler, Self-Hosted Proxy Kit, CLI, Remote MCP & x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "routerpulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "llm-router",
+    "deepseek-alternative",
+    "openai-proxy",
+    "litellm",
+    "cost-optimization",
+    "failover",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
