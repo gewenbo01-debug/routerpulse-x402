@@ -1,5 +1,7 @@
 # RouterPulse x402 ⚡
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-routerpulse-x402-98641b22/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-routerpulse-x402-98641b22)
+
 > LLM Price-Hike Auto-Router & OpenAI-Compatible Failover Guard (DeepSeek 10x Shock Calculator, LiteLLM/OpenRouter Config Compiler, Self-Hosted Proxy Kit, Remote MCP & x402 Base USDC).
 
 ## Links
